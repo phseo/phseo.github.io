@@ -10,6 +10,26 @@ theme: jekyll-theme-minimal
 google_scholar: https://scholar.google.com/citations?user=Tp7U8_UAAAAJ&hl=en
 
 publications:
+  - title: "All-St3R SLAM: Real-time RGB Dynamic SLAM with Pixel-wise Motion Masking"
+    url: #
+    authors: Yewon Kim, Paul Hongsuck Seo, Sang Chul Ahn
+    conf: IROS 2026
+  - title: "Direct Diffusion Score Preference Optimization via Stepwise Contrastive Policy-Pair Supervision"
+    url: #
+    authors: Dohyun Kim, Seungwoo Lyu, Seung Wook Kim, Paul Hongsuck Seo
+    conf: ECCV 2026
+  - title: "GOAT: A Training Framework for Goal-Oriented Agent with Tools"
+    url: #
+    authors: Hyunji Min, Sangwon Jung, Junyoung Sung, Dosung Lee, Leekyeung Han, Paul Hongsuck Seo
+    conf: ACL 2026 (Findings)
+  - title: "CRIT: Graph-Based Automatic Data Synthesis to Enhance Cross-Modal Multi-Hop Reasoning"
+    url: #
+    authors: Junyoung Sung, Seungwoo Lyu, Minjun Kim, Sumin An, Arsha Nagrani, Paul Hongsuck Seo
+    conf: CVPR 2026
+  - title: "Robust Image Self-Recovery against Tampering using Watermark Generation with Pixel Shuffling"
+    url: #
+    authors: Minyoung Kim, Paul Hongsuck Seo
+    conf: CVPR 2026 (Findings)
   - title: "Seg4Diff: Unveiling Open-Vocabulary Segmentation in Text-to-Image Diffusion Transformers"
     url: #
     authors: "Chaehyun Kim, Heeseong Shin, Heeji Yoon, Eunbeen Hong, Anurag Arnab, Paul Hongsuck Seo, +Sunghwan Hong, +Seungryong Kim (+ corresponding authors)"
