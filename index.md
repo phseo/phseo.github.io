@@ -40,6 +40,7 @@ I am an associate professor in the [Department of Computer Science and Engineeri
 
 * * *
 # Academic Services
+* **Workshop Organizer**, [The Embodied Agents and Dialog Workshop and Challenge](https://ead-workshop.github.io/){:target="_blank"}, ECCV 2026
 * **Regular Program Committee Member (Area Chair)**, in NeurIPS, CVPR, ICML, NeurIPS, ICCV, AAAI.
 * **Regular Program Committee Member (Reviewer)** in CVPR, NeurIPS, ICLR, ICML, ICCV and ACL.
 * **KCCV 2026 Organizing Committee Member** Finance Chair.
