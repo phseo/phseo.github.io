@@ -10,6 +10,30 @@ theme: jekyll-theme-minimal
 google_scholar: https://scholar.google.com/citations?user=Tp7U8_UAAAAJ&hl=en
 
 publications:
+  - title: "Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation"
+    url: https://ku-miil.github.io/TRANS/
+    authors: Geonhee Han, Youngseo Kim, Dohyun Kim, Sehwan Park, Seung Wook Kim, Paul Hongsuck Seo
+    conf: AAAI 2027
+  - title: "Breaking the Visual Shortcuts in Multimodal Knowledge-Based Retrieval"
+    url: https://arxiv.org/abs/2511.22843
+    authors: Dosung Lee, Sangwon Jung, Boyoung Kim, Minyoung Kim, Sungyeon Kim, Junyoung Sung, Paul Hongsuck Seo
+    conf: EACL 2027 (Findings)
+  - title: "Image Diffusion Models Exhibit Emergent Temporal Propagation in Videos"
+    url: https://arxiv.org/abs/2511.19936
+    authors: Youngseo Kim, Dohyun Kim, Geonhee Han, Paul Hongsuck Seo
+    conf: The Visual Computer, 2026
+  - title: "Advancing DialNav through Automatic Embodied Dialog Augmentation"
+    url: https://arxiv.org/abs/2606.19948
+    authors: Leekyeung Han, Sangwon Jung, Hyunji Min, Jinseong Jeong, Minyoung Kim, Paul Hongsuck Seo
+    conf: EMNLP 2026
+  - title: "Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing"
+    url: https://ku-miil.github.io/semantic-svg-generation/
+    authors: "*Sehwan Park, *Taehoon Kim, Geonhee Han, Dohyun Kim, Seung Wook Kim, Paul Hongsuck Seo (* equal contribution)"
+    conf: EMNLP 2026
+  - title: "Revisiting Task Vectors: A Structural Analysis of Their Limits"
+    url: #
+    authors: Leekyeung Han, Hyeseung Ji, Sangwon Jung, Seungwoo Lyu, Paul Hongsuck Seo
+    conf: EMNLP 2026 (Findings)
   - title: "All-St3R SLAM: Real-time RGB Dynamic SLAM with Pixel-wise Motion Masking"
     url: #
     authors: Yewon Kim, Paul Hongsuck Seo, Sang Chul Ahn
@@ -52,7 +76,7 @@ publications:
     conf: Interspeech 2025
   - title: "Bridging Audio and Vision: Zero-Shot Audiovisual Segmentation by Connecting Pretrained Models"
     url: #
-    authors: "Seung-jae Lee, Paul Hongsuck "
+    authors: "Seung-jae Lee, Paul Hongsuck Seo"
     conf: Interspeech 2025
   - title: "ReSCORE: Label-free Iterative Retriever Training for Multi-hop Question Answering with Relevance-Consistency Supervision"
     url: #
